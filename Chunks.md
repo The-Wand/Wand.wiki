@@ -1,0 +1,7 @@
+**CMAltitudeData**
+577319416b76366bff2ac9a30ff598f439cd52c1
+`#3AA8C1`
+
+**CMDeviceMotion**
+577319416b76366bff2ac9a30ff598f439cd52c1
+`#3AA8C1`
